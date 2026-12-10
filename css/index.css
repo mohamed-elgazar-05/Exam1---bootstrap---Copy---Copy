@@ -1,0 +1,1137 @@
+@font-face {
+    font-family: 'exo';
+    src: url('../Fonts/Exo-VariableFont_wght.ttf');
+
+}
+
+@font-face {
+    font-family: 'Daysone';
+    src: url('../Fonts/Days_One/DaysOne-Regular.ttf');
+}
+@font-face {
+    font-family: 'inter';
+    src: url('../Fonts/inter/Inter-VariableFont_opsz\,wght.ttf');
+}
+.padd-10{
+        padding-top: 10%;
+
+}
+.paddbt-5{
+    padding-bottom: 5%;
+}
+
+.exo {
+    font-family: 'exo', sans-serif;
+
+}
+
+.Daysone {
+    font-family: 'Daysone', sans-serif;
+
+}
+.inter {
+    font-family: 'inter', sans-serif;
+
+}
+
+.main-color {
+color: #E5550D;
+}
+.secondmain-color {
+color: #4A5565;
+}
+.thirdmain-color{
+    color: #7C2D12;
+}
+.main-backcolor{
+    background-color: #E5550D;
+}
+.second-backcolor{
+    background-color: #F3F4F6;
+}
+
+html,
+body {
+    color: #000;
+    scroll-behavior: smooth;
+
+    font-family: 'inter', sans-serif;
+}
+.navbar{
+    background-color: #ffff;
+}
+ .icon-cube{
+    background-color: #E5550D;
+
+}
+ .fa-cube{
+    color: #ffffff;
+}
+.navbar h1{
+font-size: 24px;
+font-weight: 700;
+}
+.navbar li a {
+color: #424C5D;
+font-size: 16px;
+font-weight: 500;
+}
+.navbar ul .nav-link.active {
+    color: #EA580C;
+}
+.navbar .signin-btn {
+    background-color:#ffffff ;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+}
+.navbar .signin-btn:hover
+ { color:#E5550D ;
+ 
+}
+.navbar .getstarted-btn{
+    border: none;
+    color: #ffffff;
+
+}
+.navbar .getstarted-btn:hover{
+    box-shadow:     0 10px 10px #e5550d8c;
+
+
+}
+/* .navbar  .nav-item:hover {
+    color: #EA580C;
+    text-decoration: underline;
+}
+.navbar  .nav-link a::after {
+    width: 100%;
+}
+.navbar .nav-link a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #EA580C;
+    transition: width 0.5s ease-in-out;
+} */
+
+
+header{
+    margin-bottom: 0;
+
+}
+.home{
+background-color: #FFFDFA;
+    background-repeat: no-repeat;
+background-size: cover;
+    background-position: center center;
+
+}
+.content {
+        padding-top: 90px;
+}
+
+
+.home h1{
+    color: #000;
+font-size: 60px;
+font-weight: 900;
+
+}
+.home p{
+    font-size: 20px;
+    font-weight: 500;
+}
+ .first-title{
+    background-image: linear-gradient(#FDEADD);
+    font-size: 14px;
+    font-weight: 500;
+    width: fit-content;
+}
+
+.home .leftside .start-prject-btn{
+    text-align: center;
+    color: #ffffff;
+    background-color: #C5430C;
+    font-weight: 600;
+    font-size: 18px;
+      transition: transform .7s ease ;
+
+}
+
+.home .leftside .start-prject-btn:hover{
+  transform: translatey(-5px);
+    box-shadow:     0 10px 14px #e5550d8c;
+
+
+}
+
+.home .leftside .watch-demo-btn{
+    text-align: center;
+    color: #364153;
+    border:solid #D1D5DC;
+    background-color: #ffff;
+      font-weight: 600;
+    font-size: 18px;
+
+}
+.home .leftside .watch-demo-btn:hover{
+    color: #C5430C;
+    border-color: #C5430C;
+            transition:  .5s ease ;
+
+}
+.reviews h5{
+    font-size: 30px;
+    font-weight: 700;
+}
+.reviews div{
+    font-size: 15px;
+    font-weight: 300;
+}
+.home .image{
+    background-color: #FFFFFF;
+    text-align: center;
+
+}
+.home .rightside .shadow{
+   transform: rotate(5deg);
+   background-color: #F7DBCA;
+inset:0;    
+width: 95%;
+
+}
+.home .rightside .icon-code{
+    top: 0;
+    right: 0;
+
+}
+.home .rightside .icon-phone{
+    bottom: 0;
+    left: 0;
+   
+
+}
+
+.home .img{
+    width: 100%;
+}
+.section{
+
+}
+footer{
+    background-color: #FFFFFF;
+
+}
+footer .hr{
+    background-color: #E5E7EB;
+
+}
+
+.footer P{
+    font-size: 15px;
+    color: #8F97A4;
+}
+.footer .icons a{
+    text-decoration: none;
+    color: #4B5666;
+    background-color: #F3F4F6;
+}
+.footer a:HOVER{
+    color: #ffff;
+    background-color: #E5550D;
+}
+
+
+ 
+.section .head .title  {
+
+    color: #7008E7;
+    font-weight: 600;
+    font-size: 15px;
+        border:#DDD6FF solid 2px;
+        background-color: #FAF5FF;
+
+
+}
+.services  {
+padding: 10% 0px;
+}
+ .head h2{
+font-size: 48px;
+    font-weight: 900;
+}
+
+ .head  p {
+    font-size: 20px;
+    font-weight: 400;
+
+}
+.services .cards .card  {
+   border: solid #F3F4F6 1px;
+}
+.services .cards .card .icon {
+    width: fit-content;
+    font-size: 24px;
+    font-weight: 400;
+}
+.services .cards .card h3 {
+    font-size: 20px;
+    font-weight: 700;
+}
+.services .cards .card p {
+    font-size: 15px;
+    font-weight: 400;
+}
+.services .cards .card li {
+    font-size: 15px;
+    font-weight: 400;
+}
+.services .cards .card a {
+    font-size: 16px;
+    font-weight: 600;
+}
+.services .cards .card:hover  {
+    transform: translateY(-15px);
+    transition: .5s ease-in-out;
+        box-shadow:     0 10px 5px #e5550d8c;
+
+    
+}
+.services .cards  .card:hover .icon  {
+    transform: scale(1.1);
+    transition: .3s ease-in-out;
+    
+}
+.services .cards .card:hover a i {
+    transform: translatex(5px);
+    transition: .5s ease-in-out;
+    
+}
+.services .cards .card a:hover{
+   color: #C2410C;
+    
+}
+.services .cards .card1 .icon {
+background-color: #CF480C;}
+.services .cards .card2 .icon {
+background-image: linear-gradient(to top,#C2410C , #ea916e );
+}
+.services .cards .card3 .icon {
+background-image: linear-gradient(to bottom, #C2410C , #ea916e );
+}
+.services .cards .card4 .icon {
+background-image: linear-gradient(to bottom right, #ea916e  , #C2410C );
+}
+.services .cards .card5 .icon {
+background-image: linear-gradient(to bottom left, #ea916e , #C2410C );
+}
+.services .cards .card6 .icon {
+background-color: #CF480C;}
+.technology .nav-tabs .nav-link{
+      color: #4B5563;
+    background: transparent;
+
+    border: none;
+    border-bottom: 3px solid transparent;
+
+    font-size: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.technology .nav-tabs .nav-link.active{
+       color: #EA580C !important;
+    background: transparent !important;
+    border: none;
+    border-bottom: 3px solid #EA580C !important;
+    border-radius: 0;
+}
+.technology .nav-tabs .nav-link.active i{
+     color: #EA580C !important;
+
+}
+.technology .nav-tabs .nav-link:hover{
+        color: #EA580C;
+
+}
+.technology .nav-tabs .nav-link i{
+          color: #4B5563;
+
+}
+.nav-tabs .tab-content .card:hover {
+    transform: translateY(-10px);
+    box-shadow:     0px 2px  7px #424C5D;
+    transition:  0.3s ease-in-out;
+}
+.nav-tabs .tab-content .card  {
+    border: none;
+   
+}
+.nav-tabs .tab-content .card h4 {
+    color: #7C2D12;
+    font-size: 20px;
+    font-weight: 700;
+   
+}
+.nav-tabs .tab-content .card p {
+    color: #4A5565;
+    font-size: 15px;
+    font-weight: 400;
+   
+}
+.nav-tabs .tab-content .card span {
+    font-size: 10px;
+   
+}
+.nav-tabs .tab-content .Reactjs {
+    background-color: #E7F1FF;
+    
+   
+}
+.nav-tabs .tab-content  .Reactjs .icon{
+    
+   background-color: #2B7FFF;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .Reactjs span{
+    
+  background-color: #DBEAFE;
+  color: #193CB8;
+}
+.nav-tabs .tab-content  .Nextjs {
+    background-color: #F6F7F9;
+    
+   
+}
+.nav-tabs .tab-content  .Nextjs .icon{
+    
+   background-color: #000000;
+  
+}
+
+.nav-tabs .tab-content  .Nextjs span{
+    
+  background-color: #F3F4F6;
+  color: #717982;
+}
+.nav-tabs .tab-content  .Nextjs .icon p{
+    background-color: none;
+    color: #ffff;
+   font-size: 16px;
+   font-weight: 700;
+}
+.nav-tabs .tab-content  .Vuejs {
+    background-color: #E5FCED;
+    
+   
+}
+.nav-tabs .tab-content  .Vuejs .icon{
+    
+   background-color: #00C950;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .Vuejs span{
+    
+  background-color: #DBFCE7;
+  color: #086630;
+}
+.nav-tabs .tab-content  .Angular {
+    background-color: #FFF4E6;
+    
+   
+}
+.nav-tabs .tab-content  .Angular .icon{
+    
+   background-color: #FF6900;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .Angular span{
+    
+  background-color: #FFEDD4;
+  color: #9F2D00;
+}
+.nav-tabs .tab-content  .TailwindCSS {
+    background-color: #E4FDFF;
+    
+   
+}
+.nav-tabs .tab-content  .TailwindCSS .icon{
+    
+   background-color: #00B8DB;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .TailwindCSS span{
+    
+  background-color: #CEFAFE;
+  color: #005F78;
+}
+.nav-tabs .tab-content  .Nodejs {
+    background-color: #E4FCEC;
+    
+   
+}
+.nav-tabs .tab-content  .Nodejs .icon{
+    
+   background-color: #00A63E;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .Nodejs span{
+    
+  background-color: #E6FCED;
+  color: #016630;
+}
+.nav-tabs .tab-content  .Python {
+    background-color: #E6F1FF;
+    
+   
+}
+.nav-tabs .tab-content  .Python .icon{
+    
+   background-color: #155DFC;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .Python span{
+    
+  background-color: #E1EEFE;
+  color: #193CB8;
+}
+.nav-tabs .tab-content  .Golang {
+    background-color: #FFEBEB;
+    
+   
+}
+.nav-tabs .tab-content  .Golang .icon{
+    
+   background-color: #E7000B;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .Golang span{
+    
+  background-color: #FFE2E2;
+  color: #9F0733;
+}
+.nav-tabs .tab-content  .Java {
+    background-color: #E6FDEE;
+    
+   
+}
+.nav-tabs .tab-content  .Java .icon{
+    
+   background-color: #9810FA;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .Java span{
+    
+  background-color: #F5ECFF;
+  color: #6E11B0;
+}
+.nav-tabs .tab-content  .NETCore {
+    background-color: #E8EDFF;
+    
+   
+}
+.nav-tabs .tab-content  .NETCore .icon{
+    
+   background-color: #4F39F6;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .NETCore span{
+    
+  background-color: #E0E7FF;
+  color: #372AB4;
+}
+.nav-tabs .tab-content  .Ruby {
+    background-color: #F7EFFF;
+    
+   
+}
+.nav-tabs .tab-content  .Ruby .icon{
+    
+   background-color: #009689;
+   font-size: 24px;
+   font-weight: 400;
+}
+.nav-tabs .tab-content  .Ruby span{
+    
+  background-color: #CBFBF1;
+  color: #005F5A;
+}
+.nav-tabs .tab-content  .ReactNative {
+    background-color: #EAF3FF;
+    
+   
+}
+.nav-tabs .tab-content  .ReactNative .icon{
+    
+   background-color: #2B7FFF;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .ReactNative span{
+    
+  background-color: #DBEAFE;
+  color: #193CC8;
+}
+.nav-tabs .tab-content  .Flutter {
+    background-color: #DFFCFE;
+    
+   
+}
+.nav-tabs .tab-content  .Flutter .icon{
+    
+   background-color: #00B8DB;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .Flutter span{
+    
+  background-color: #CEFAFE;
+  color: #286D7C;
+}
+.nav-tabs .tab-content  .iOSNative {
+    background-color: #F6F7F8;
+    
+   
+}
+.nav-tabs .tab-content  .iOSNative .icon{
+    
+   background-color: #364153;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .iOSNative span{
+    
+  background-color: #F3F4F6;
+  color: #1E2939;
+}
+.nav-tabs .tab-content  .AndroidNative {
+    background-color: #E7FCEE;
+    
+   
+}
+.nav-tabs .tab-content  .AndroidNative .icon{
+    
+   background-color: #00A63E;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .AndroidNative span{
+    
+  background-color: #DBFCE7;
+  color: #246630;
+}
+.nav-tabs .tab-content  .Xamarin {
+    background-color: #F7EFFF;
+    
+   
+}
+.nav-tabs .tab-content  .Xamarin .icon{
+    
+   background-color: #9810FA;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .Xamarin span{
+    
+  background-color: #F3E8FF;
+  color: #723ABF;
+}
+.nav-tabs .tab-content  .PWA {
+    background-color: #FFF2E1;
+    
+   
+}
+.nav-tabs .tab-content  .PWA .icon{
+    
+   background-color: #F54900;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .PWA span{
+    
+  background-color: #FFEDD4;
+  color: #9F2D00;
+}
+.nav-tabs .tab-content  .AmazonAWS {
+    background-color: #FFF3E4;
+    
+   
+}
+.nav-tabs .tab-content  .AmazonAWS .icon{
+    
+   background-color: #FF6900;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .AmazonAWS span{
+    
+  background-color: #FFEDD4;
+  color: #B82D00;
+}
+.nav-tabs .tab-content  .MicrosoftAzure {
+    background-color: #E5F0FF;
+    
+   
+}
+.nav-tabs .tab-content  .MicrosoftAzure .icon{
+    
+   background-color: #2B7FFF;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .MicrosoftAzure span{
+    
+  background-color: #DBEAFE;
+  color: #2C4FCA;
+}
+.nav-tabs .tab-content  .GoogleCloud {
+    background-color: #FEE9E9;
+    
+   
+}
+.nav-tabs .tab-content  .GoogleCloud .icon{
+    
+   background-color: #FB2C36;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .GoogleCloud span{
+    
+  background-color: #FFE2E2;
+  color: #C72E12;
+}
+.nav-tabs .tab-content  .Docker {
+    background-color: #E5F0FE;
+    
+   
+}
+.nav-tabs .tab-content  .Docker .icon{
+    
+   background-color: #2B7FFF;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .Docker span{
+    
+  background-color: #DBEAFE;
+  color: #2C73D3;
+}
+.nav-tabs .tab-content  .Kubernetes {
+    background-color: #F7EFFF;
+    
+   
+}
+.nav-tabs .tab-content  .Kubernetes .icon{
+    
+   background-color: #9810FA;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .Kubernetes span{
+    
+  background-color: #F3E8FF;
+  color: #6E18C5;
+}
+.nav-tabs .tab-content  .CICDPipeline {
+    background-color: #F5F7F8;
+    
+   
+}
+.nav-tabs .tab-content  .CICDPipeline .icon{
+    
+   background-color: #364153;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .CICDPipeline span{
+    
+  background-color: #F3F4F6;
+  color: #1E2939;
+}
+.nav-tabs .tab-content  .PostgreSQL {
+    background-color: #E4EFFF;
+    
+   
+}
+.nav-tabs .tab-content  .PostgreSQL .icon{
+    
+   background-color: #1447E6;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .PostgreSQL span{
+    
+  background-color: #DBEAFE;
+  color: #193CB8;
+}
+.nav-tabs .tab-content  .MongoDB {
+    background-color: #E8FDEF;
+    
+   
+}
+.nav-tabs .tab-content  .MongoDB .icon{
+    
+   background-color: #008236;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .MongoDB span{
+    
+  background-color: #DBFCE7;
+  color: #016630;
+}
+.nav-tabs .tab-content  .Redis {
+    background-color:#FEE9E9 ;
+    
+   
+}
+.nav-tabs .tab-content  .Redis .icon{
+    
+   background-color: #C10007;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .Redis span{
+    
+  background-color: #FFE2E2;
+  color: #9F0712;
+}
+.nav-tabs .tab-content  .MySQL {
+    background-color: #FEFBD8;
+    
+   
+}
+.nav-tabs .tab-content  .MySQL .icon{
+    
+   background-color: #D08700;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .MySQL span{
+    
+  background-color: #FEF9C2;
+  color: #894B00;
+}
+.nav-tabs .tab-content  .Elasticsearch {
+    background-color: #F7F0FF;
+    
+   
+}
+.nav-tabs .tab-content  .Elasticsearch .icon{
+    
+   background-color: #9810FA;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .Elasticsearch span{
+    
+  background-color: #F6EFFF;
+  color: #6E11B8;
+}
+.nav-tabs .tab-content  .GraphQL {
+    background-color: #EAEFFF;
+    
+   
+}
+.nav-tabs .tab-content  .GraphQL .icon{
+    
+   background-color: #4F39F6;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .GraphQL span{
+    
+  background-color: #E0E7FF;
+  color: #6D51AE;
+}
+.nav-tabs .tab-content  .Vite {
+    background-color: #F6EEFF;
+    
+   
+}
+.nav-tabs .tab-content  .Vite .icon{
+    
+   background-color: #AD46FF;
+   font-size: 24px;
+}
+.nav-tabs .tab-content  .Vite span{
+    
+  background-color: #F3E8FF;
+  color: #872FB3;
+}
+.testimonials {
+    background-color: #FAF9F8;
+    padding-top: 10%;
+
+}
+.testimonials .slide1-btn.active{
+   background-color: #CF480C;
+   
+}
+.testimonials .slide-btn{
+   width: 10px; height: 10px;
+   background-color: #C5430C;
+   
+}
+.testimonials .slide-btn:hover{
+   width: 40px; height: 20px;
+   border-radius:20px ;
+   transition:0.5s ease-in-out;
+      background-color: #c5440c9b;
+
+   
+}
+.testimonials .Rating{
+    font-size: 12.5px;
+    font-weight: 500;
+}
+.testimonials blockquote{
+    color: #364153;
+    font-size: 20px;
+    font-weight: 500;
+}
+.testimonials .precetenage{
+    font-size: 30px;
+    font-weight: 700;
+}
+.testimonials .name{
+    color: #7C2D12;
+     font-size: 18px;
+    font-weight: 700;
+}
+.testimonials .job{
+     font-size: 18px;
+}
+.testimonials .image{
+    width: 10%;
+    border: solid  #FBDDCE;
+    padding: 2px;
+}
+.testimonials .image .facheck {
+bottom: 0;
+left:70%;  
+border: solid #ffff 2px;
+font-size: 14px;
+font-weight: 400;
+}
+.testimonials .quote {
+color: #C5430C;   
+    background-image: linear-gradient(#FDEADD);
+    font-size: 20px;
+    font-weight: 500;
+    padding:15px ;
+}
+.testimonials .thecarousel {
+    padding-top: 10%;
+
+}
+.testimonials .carousel-item:hover .quote {
+transform: scale(1.15);
+transition: 0.5s ease-in-out;
+}
+
+
+.testimonials .fa-star {
+color: #FDC700;
+   
+}
+.faq .the-accordion .accordion-item {
+    border: solid #E5E7EB 1px;
+    
+}
+.faq .the-accordion .accordion-item h2 span {
+font-size: 18px;
+font-weight: 600;
+}
+.faq .the-accordion .accordion-item:hover{
+    border: solid #C2410C 1px;
+
+}
+.faq .the-accordion .accordion-item button:focus{
+background-color: #ffff;
+
+box-shadow: none;
+}
+.faq .the-accordion .accordion-item button:hover{
+background-color: #F9FAFB;
+
+}
+
+.accordion-header{
+
+}
+.Contact-Us {
+    background-color:#FEF7F3;
+}
+.Contact-Us .Why-clarity{
+    background-color: #BC470A;
+}
+.Why-clarity h4{
+    font-size: 24px;
+    font-weight: 700;
+
+}
+.Why-clarity h5{
+    font-size: 16px;
+    font-weight: 600;
+    color: #F5FFFF;
+
+}
+.Why-clarity p{
+    color: #F2DACF;
+    font-size: 12.5px;
+    font-weight: 400;
+}
+.Why-clarity .icon {
+    background-color: #CB6B3B;
+}
+.Get-Your-Free h3{
+    font-size: 24px;
+    font-weight: 700;
+
+}
+.Get-Your-Free p{
+    font-size: 17.5px;
+    font-weight: 400;
+
+}
+.Get-Your-Free  .forms input:focus , .Get-Your-Free  .forms select:focus , .Get-Your-Free  .forms textarea:focus{
+    border: solid #EA580C 2px !important;
+    box-shadow:     0px 0px 14px #e5550d8c;
+
+}
+.Get-Your-Free  .forms button{
+   background-image: linear-gradient(to  left, #ea916e , #C2410C 75% );
+
+}
+.Get-Your-Free  .forms button:hover{
+transform: translateY(-10px);
+transition: .5s ease-in-out;
+}
+.Get-Your-Free .forms .Project-bdget {
+    cursor: pointer;
+}
+.Get-Your-Free .forms .chosen{
+ border: solid #D1D5DC 2px;
+    background-color: #FFFFFF;
+    color: #D1D5DC;
+    
+}
+.Get-Your-Free .forms .chosen .price{
+
+    color: black;
+    
+}
+.Get-Your-Free .forms .radio:checked + .chosen{
+    border: solid #EA580C 2px;
+    background-color: #FEF7F3;
+    color: #EA580C;
+    
+}
+.Get-Your-Free .forms .radio{
+   border: none;
+z-index: -1;    
+}
+
+
+.mega-dropdown {
+    position: static !important;
+}
+
+.mega-menu {
+    width: calc(100vw - 48px);
+    max-width: 1700px;
+    position: absolute;
+    top: 100%;
+    left: 50% !important;
+    transform: translateX(-50%);
+    padding: 35px 30px;
+    margin: 0;
+    border: none;
+    border-radius: 24px;
+    background: white;
+    box-shadow: 0 15px 40px rgba(0,0,0,.15);
+}
+
+.mega-menu h5 {
+    color: #EA580C;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 12px;
+    margin-bottom: 20px;
+    text-decoration: none;
+    border-radius: 12px;
+}
+
+.service-item:hover {
+    background: #FEF7F3;
+}
+
+.service-icon {
+    min-width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #FCEDE6;
+    color: #EA580C;
+    font-size: 22px;
+}
+
+.service-item h6 {
+    color: #182033;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.service-item p {
+    color: #737D91;
+    margin: 0;
+    font-size: 16px;
+}
+
+.contact-card {
+    background: #FEF0E9;
+    border: 1px solid #FFD0B9;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+.contact-card h5 {
+    color: #182033;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #596579;
+    line-height: 1.6;
+}
+
+.contact-card a {
+    color: #EA580C;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 991px) {
+    .mega-menu {
+        position: static !important;
+        width: 100%;
+        max-width: 100%;
+        transform: none;
+        box-shadow: none;
+        padding: 20px;
+    }
+}
+.gradient-text {
+  background: linear-gradient(90deg, #EA580C 0%, #F97316 50%, #C2410C 100%);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
